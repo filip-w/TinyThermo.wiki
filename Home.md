@@ -7,7 +7,11 @@ Modular design, with readily available modules. Based on Arduino Nano, MAX31855 
 # Hardware
 ## Connectors
 ### Mini thermocouple connector
+Search ebay for "type k connector"  
+<img src="https://drive.google.com/uc?export=view&id=1E-IZT2HgfCYqAt4lk-QBsdkgAUFBpKYn" width="30%">  
 ### M12 5-pin connector
+Search ebay for "M-12 5-pin"  
+<img src="https://drive.google.com/uc?export=view&id=1E-OJZjG0U2pHvYKkHTzf0BvyJQIADJyN" width="30%">  
 
 ## Modules
 ### CAN mcp2515 module
@@ -40,9 +44,25 @@ If fitted ,desolder the ISP header.
 
 # Software
 ## Configuration
+<img src="https://drive.google.com/uc?export=view&id=1E16g3b9vq0E5YxnmU8XJAd_fibtRks8m" width="40%">  
+
 ### CAN Buadrate and message ID
+Base id is preset in software to **0x600** (hex).  
+With switch number 1 and 2 the user are able to offset the actual send CAN-message id from the base ID.
+* 00 600
+* 01 601
+* 10 602
+* 11 603
+
 ### Filter setting
+Switch number 4, marked low pass filter will activate 1 sec moving average filter on all four thermocouple channels.
 ### Update rate
+Main loop update rate is preset to 10Hz.  
+This means that the CAN-message update rate is updated 10 per second.  
+All 4 thermocouple frontends channels is scanned 10 per second.  
+
+The user has the ability to change this in the software under "General Setup".  
+Change the variable **UpdateRate** to the desired update rate in hertz.
 ## Arduino project
 ## Error codes
 
