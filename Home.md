@@ -44,10 +44,10 @@ If fitted ,desolder the ISP header.
 
 # Software
 ## CAN-message description
-The module sends 1 8-byte CAN message.
-The CAN-message consist of 4 temperature signals.
-Each temperature signal is 16 bits long.
-A DBC-file is available in the projects code section.
+The module sends 1 8-byte CAN message.  
+The CAN-message consist of 4 temperature signals.  
+Each temperature signal is 16 bits long.  
+A DBC-file is available in the projects code section.  
 ## Configuration
 <img src="https://drive.google.com/uc?export=view&id=1E16g3b9vq0E5YxnmU8XJAd_fibtRks8m" width="40%">  
 
