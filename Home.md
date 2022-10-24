@@ -1,0 +1,13 @@
+Welcome to the TeenyThermo wiki!
+![View of front panel](https://drive.google.com/file/d/1DGSzpSRXoh9bpPBaYvshYw4Cg8uiGRt0/view?usp=sharing)
+# Hardware
+## Modules
+### CAN mcp2515 module
+Determine if you need to activate the CAN-termination with the jumper.
+### Power supply module
+Bridge the pads for 5v with solder.
+Adjust the voltage to 5 volt.
+### Microcontroller
+Arduino nano
+If fitted ,desolder the ISP header.
+### Logic level shifter module
