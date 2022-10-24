@@ -1,7 +1,14 @@
 # Welcome to the TeenyThermo wiki!  
 <img src="https://drive.google.com/uc?export=view&id=1DGSzpSRXoh9bpPBaYvshYw4Cg8uiGRt0" width="50%">  
 
+A low-cost and accurate open source thermocouple to CAN module for the DIY enthusiast.  
+Modular design, with readily available modules. Based on Arduino Nano, MAX31855 and MCP2515 CAN-module.
+
 # Hardware
+## Connectors
+### Mini thermocouple connector
+### M12 5-pin connector
+
 ## Modules
 ### CAN mcp2515 module
 <img src="https://drive.google.com/uc?export=view&id=1DsmgYTPVMUl9YUCqnLVLg7HM4B8bQWpS" width="30%">  
@@ -27,4 +34,15 @@ If fitted ,desolder the ISP header.
 ## Assembly
 <img src="https://drive.google.com/uc?export=view&id=1Ddn7yH06eK4jtEf1pFX9np-QqG0VW8yp" width="40%">  
 <img src="https://drive.google.com/uc?export=view&id=1Dj1mRlmUJIMuDl9SfdlUM2WSLFB-APkG" width="40%">  
+
+## Schematic
+<img src="https://drive.google.com/uc?export=view&id=1smZ2DH1N9tnf2adTnMeDyKaviL3eeLed">  
+
+# Software
+## Configuration
+### CAN Buadrate and message ID
+### Filter setting
+### Update rate
+## Arduino project
+## Error codes
 
