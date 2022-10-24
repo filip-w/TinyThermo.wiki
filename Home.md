@@ -1,5 +1,5 @@
 Welcome to the TeenyThermo wiki!
-<img src="https://drive.google.com/uc?export=view&id=1DGSzpSRXoh9bpPBaYvshYw4Cg8uiGRt0" width="50%" height="50%">
+<img src="https://drive.google.com/uc?export=view&id=1DGSzpSRXoh9bpPBaYvshYw4Cg8uiGRt0" width="50%">
 # Hardware
 ## Modules
 ### CAN mcp2515 module
