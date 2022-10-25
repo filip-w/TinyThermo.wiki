@@ -1,5 +1,5 @@
 # Welcome to the TeenyThermo wiki!  
-<img src="https://drive.google.com/uc?export=view&id=1DGSzpSRXoh9bpPBaYvshYw4Cg8uiGRt0" width="50%">  
+<img src="https://user-images.githubusercontent.com/19527360/197715762-296d8adb-4eb1-4c4a-ade1-bad1a5c5d724.jpg" width="30%">
 
 A low-cost and accurate open source thermocouple to CAN module for the DIY enthusiast.  
 Modular design, with readily available modules. Based on Arduino Nano, MAX31855 and MCP2515 CAN-module.
@@ -8,39 +8,43 @@ Modular design, with readily available modules. Based on Arduino Nano, MAX31855 
 ## Connectors
 ### Mini thermocouple connector
 Search ebay for "type k connector"  
-<img src="https://drive.google.com/uc?export=view&id=1E-IZT2HgfCYqAt4lk-QBsdkgAUFBpKYn" width="30%">  
-### M12 5-pin connector
+<img src="https://user-images.githubusercontent.com/19527360/197717164-cdf4b07a-f4ce-4ed5-8347-b4557381769f.jpg" width="30%">  
+
+### M12
+5-pin connector  
 Search ebay for "M-12 5-pin"  
-<img src="https://drive.google.com/uc?export=view&id=1E-OJZjG0U2pHvYKkHTzf0BvyJQIADJyN" width="30%">  
+<img src="https://user-images.githubusercontent.com/19527360/197717287-8bbf7c00-a172-45c3-acb6-b81e7d77e7ab.jpg" width="30%">  
 
 ## Modules
 ### CAN mcp2515 module
-<img src="https://drive.google.com/uc?export=view&id=1DsmgYTPVMUl9YUCqnLVLg7HM4B8bQWpS" width="30%">  
+<img src="https://user-images.githubusercontent.com/19527360/197717389-b6a1e21d-3574-4669-8735-47b3d6854cda.jpg" width="30%">  
 
 Determine if you need to activate the CAN-termination with the jumper.
 ### Power supply module
 Mini DC-DC 12-24V To 5V 3A Step Down Power  
 Search ebay for "mini dc-dc 12-24"  
-<img src="https://drive.google.com/uc?export=view&id=1DzaK9o4Li_P-uchNmHaelQV-eKkaQeCx" width="30%">
-<img src="https://drive.google.com/uc?export=view&id=1DzWwgtbAcGp-8Tc079ZzRM1hybfj31LJ" width="25%">  
+<img src="https://user-images.githubusercontent.com/19527360/197717500-de007d60-f6d3-47e9-9333-6f687362964e.jpg" width="30%">
+<img src="https://user-images.githubusercontent.com/19527360/197717674-7571f659-e236-4f29-b916-2ab1da46d1fc.jpg" width="25%">  
+
 Prepare the module by performing the following steps
 * Bridge the pads for 5v with solder.
 * Adjust the voltage to 5 volt with the potentiometer.
 * Solder on a 4-pin pin header.
 ### Microcontroller  
 Arduino nano  
-<img src="https://drive.google.com/uc?export=view&id=1DyGZpyj5Po2U3qiv4EBD-bu_rZPpj0XE" width="25%">
+<img src="https://user-images.githubusercontent.com/19527360/197717798-0a6a7486-3602-4206-976e-c7cff32412b4.jpg" width="25%">
  
 If fitted ,desolder the ISP header.
 ### Logic level shifter module
-<img src="https://drive.google.com/uc?export=view&id=1DvQlki7nLWElGDdzXBkPgJgaXNT6RRNp" width="25%">
+<img src="https://user-images.githubusercontent.com/19527360/197717950-5912008c-f632-4f72-a91c-b4ef8abea9f4.jpg" width="25%">
 
 ## Assembly
-<img src="https://drive.google.com/uc?export=view&id=1Ddn7yH06eK4jtEf1pFX9np-QqG0VW8yp" width="40%">  
-<img src="https://drive.google.com/uc?export=view&id=1Dj1mRlmUJIMuDl9SfdlUM2WSLFB-APkG" width="40%">  
+<img src="https://user-images.githubusercontent.com/19527360/197718086-e9718cc5-6a52-4a32-9ca1-474c383beb7a.jpg" width="40%">  
+
+<img src="https://user-images.githubusercontent.com/19527360/197718178-210c8c39-0188-4020-a9de-4175ce218888.jpg" width="40%">  
 
 ## Schematic
-<img src="https://drive.google.com/uc?export=view&id=1smZ2DH1N9tnf2adTnMeDyKaviL3eeLed">  
+<img src="https://user-images.githubusercontent.com/19527360/197718283-7d19f710-e7d3-4a21-be3b-1544d42273c8.PNG">  
 
 # Software
 ## CAN-message description
@@ -49,7 +53,7 @@ The CAN-message consist of 4 temperature signals.
 Each temperature signal is 16 bits long.  
 A DBC-file is available in the projects code section.  
 ## Configuration
-<img src="https://drive.google.com/uc?export=view&id=1E16g3b9vq0E5YxnmU8XJAd_fibtRks8m" width="40%">  
+<img src="https://user-images.githubusercontent.com/19527360/197718419-11d7e8fe-9432-482e-a3a6-ee4bc148fd52.jpg" width="40%">  
 
 ### CAN Buadrate and message ID
 Base id is preset in software to **0x600** (hex).  
@@ -61,12 +65,12 @@ The following switch settings results in the following CAN-message ID.
 * 11 603
 
 ### Filter setting
-Switch number 4, marked low pass filter will activate 1 sec moving average filter on all four thermocouple channels.  
+Switch number 4, marked low pass filter will activate a 1 sec moving average filter on all four thermocouple channels.  
 Filter implementation is realized using the FIR filter by Leeman Geophysical LLC library.
 ### Update rate
 Main loop update rate is preset to 10Hz.  
-This means that the CAN-message update rate is updated 10 per second.  
-All 4 thermocouple frontends channels is scanned 10 per second.  
+This means that the CAN-message is updated 10 times per second.  
+All 4 thermocouple frontends channels is scanned 10 times per second.  
 
 The user has the ability to change this in the software under "General Setup".  
 Change the variable **UpdateRate** to the desired update rate in hertz.
