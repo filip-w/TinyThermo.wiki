@@ -16,13 +16,14 @@ Search ebay for "type k connector"
 ### M12
 5-pin connector  
 Search ebay for "M-12 5-pin"  
-<img src="https://user-images.githubusercontent.com/19527360/197717287-8bbf7c00-a172-45c3-acb6-b81e7d77e7ab.jpg" width="30%">  
+<img src="https://user-images.githubusercontent.com/19527360/197717287-8bbf7c00-a172-45c3-acb6-b81e7d77e7ab.jpg" width="50%">  
 
 ## Modules
 ### CAN mcp2515 module
 <img src="https://user-images.githubusercontent.com/19527360/197717389-b6a1e21d-3574-4669-8735-47b3d6854cda.jpg" width="30%">  
 
-Determine if you need to activate the CAN-termination with the jumper.
+Determine if you need to activate the CAN-termination with the jumper named "CAN termination".  
+Read about CAN-termination on [CAN bus topology](https://support.maxongroup.com/hc/en-us/articles/360009241840-CAN-bus-topology-and-bus-termination) for example.
 ### Power supply module
 Mini DC-DC 12-24V To 5V 3A Step Down Power  
 Search ebay for "mini dc-dc 12-24"  
@@ -36,8 +37,8 @@ Prepare the module by performing the following steps
 ### Microcontroller  
 Arduino nano  
 <img src="https://user-images.githubusercontent.com/19527360/197717798-0a6a7486-3602-4206-976e-c7cff32412b4.jpg" width="25%">
- 
-If fitted ,desolder the ISP header.
+Prepare the module by performing the following steps
+* If fitted ,desolder the ISP header.
 ### Logic level shifter module
 <img src="https://user-images.githubusercontent.com/19527360/197717950-5912008c-f632-4f72-a91c-b4ef8abea9f4.jpg" width="25%">
 
@@ -78,5 +79,9 @@ All 4 thermocouple frontends channels is scanned 10 times per second.
 The user has the ability to change this in the software under "General Setup".  
 Change the variable **UpdateRate** to the desired update rate in hertz.
 ## Arduino project
+Required libraries:
+* [autowp](https://github.com/autowp)/[arduino-mcp2515](https://github.com/autowp/arduino-mcp2515)
+* [adafruit](https://github.com/adafruit)/[Adafruit-MAX31855-library](https://github.com/adafruit/Adafruit-MAX31855-library)
+* [LeemanGeophysicalLLC](https://github.com/LeemanGeophysicalLLC)/[FIR_Filter_Arduino_Library](https://github.com/LeemanGeophysicalLLC/FIR_Filter_Arduino_Library)
 ## Error codes
 
