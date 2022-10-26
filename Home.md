@@ -4,6 +4,9 @@
 A low-cost and accurate open source thermocouple to CAN module for the DIY enthusiast.  
 Modular design, with readily available modules. Based on Arduino Nano, MAX31855 and MCP2515 CAN-module.
 
+## Where can i by one?
+Kits etc. will be available on my [my Tindie store](https://www.tindie.com/stores/filipwie/) 
+
 # Hardware
 ## Connectors
 ### Mini thermocouple connector
