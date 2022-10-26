@@ -19,6 +19,8 @@ Features:
 ## Where can i by one?
 Kits etc. will be available on my [my Tindie store](https://www.tindie.com/stores/filipwie/) 
 
+## Documentation
+
 ### [Hardware](https://github.com/filip-w/TeenyThermo/wiki/Hardware)
 
 ### [Software](https://github.com/filip-w/TeenyThermo/wiki/Software)
