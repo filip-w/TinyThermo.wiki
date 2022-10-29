@@ -27,7 +27,7 @@ Prepare the module by performing the following steps
 * Solder on a 4-pin pin header.
 ### Microcontroller  
 Arduino nano  
-<img src="https://user-images.githubusercontent.com/19527360/197717798-0a6a7486-3602-4206-976e-c7cff32412b4.jpg" width="25%">
+<img src="https://user-images.githubusercontent.com/19527360/197717798-0a6a7486-3602-4206-976e-c7cff32412b4.jpg" width="25%">  
 Prepare the module by performing the following steps
 * If fitted ,desolder the ISP header.
 ### Logic level shifter module
@@ -37,6 +37,9 @@ Prepare the module by performing the following steps
 <img src="https://user-images.githubusercontent.com/19527360/197718086-e9718cc5-6a52-4a32-9ca1-474c383beb7a.jpg" width="40%">  
 
 <img src="https://user-images.githubusercontent.com/19527360/197718178-210c8c39-0188-4020-a9de-4175ce218888.jpg" width="40%">  
+
+## BOM
+You can find a BOM-list in the projects code section, under the hardware folder.
 
 ## Schematic
 <img src="https://user-images.githubusercontent.com/19527360/197718283-7d19f710-e7d3-4a21-be3b-1544d42273c8.PNG">  
