@@ -8,7 +8,13 @@ Search ebay for "type k connector"
 Search ebay for "M-12 5-pin"  
 <img src="https://user-images.githubusercontent.com/19527360/197717287-8bbf7c00-a172-45c3-acb6-b81e7d77e7ab.jpg" width="50%">  
 
-Pinout:
+Pinout:  
+<img src="https://user-images.githubusercontent.com/19527360/198846428-0bb0093d-c74c-49ff-ac44-da0e98f55031.jpg" width="10%">  
+1. Shield
+2. 12-24VDC +
+3. Ground -
+4. CAN High
+5. CAN LOW
 ## Modules
 ### CAN mcp2515 module
 <img src="https://user-images.githubusercontent.com/19527360/197717389-b6a1e21d-3574-4669-8735-47b3d6854cda.jpg" width="30%">  
