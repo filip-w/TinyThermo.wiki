@@ -16,11 +16,12 @@ Pinout:
 4. CAN High
 5. CAN LOW
 ## Modules
-### CAN mcp2515 module
+### CAN mcp2515 module  
+Module for communication via CAN bus. The module supports CAN v2.0B with a speed of 1Mb/s. Powered with 5V and communicates with microcontroller via SPI.  
 <img src="https://user-images.githubusercontent.com/19527360/197717389-b6a1e21d-3574-4669-8735-47b3d6854cda.jpg" width="30%">  
 
 Determine if you need to activate the CAN-termination with the jumper named "CAN termination".  
-Read about CAN-termination on [CAN bus topology](https://support.maxongroup.com/hc/en-us/articles/360009241840-CAN-bus-topology-and-bus-termination) for example.
+Read about CAN-termination on [CAN bus topology](https://support.maxongroup.com/hc/en-us/articles/360009241840-CAN-bus-topology-and-bus-termination).
 ### Power supply module
 Mini DC-DC 12-24V To 5V 3A Step Down Power  
 Search ebay for "mini dc-dc 12-24"  
@@ -36,7 +37,8 @@ Arduino nano
 <img src="https://user-images.githubusercontent.com/19527360/197717798-0a6a7486-3602-4206-976e-c7cff32412b4.jpg" width="25%">  
 Prepare the module by performing the following steps
 * If fitted ,desolder the ISP header.
-### Logic level shifter module
+### Logic level shifter module  
+Bi-Directional Logic Level Shifter Converter Module 5V to 3.3V  
 <img src="https://user-images.githubusercontent.com/19527360/197717950-5912008c-f632-4f72-a91c-b4ef8abea9f4.jpg" width="25%">
 
 ## Assembly
