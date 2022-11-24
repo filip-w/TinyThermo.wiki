@@ -17,7 +17,10 @@ Features:
 * 4 channels
 
 ## Where can i by one?
-Kits etc. will be available on my [my Tindie store](https://www.tindie.com/stores/filipwie/) 
+<a href="https://www.tindie.com/stores/filipwie/?ref=offsite_badges&utm_source=sellers_FilipWie&utm_medium=badges&utm_campaign=badge_large"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-larges.png" alt="I sell on Tindie" width="200" height="104"></a>
+
+Kits etc. will be available on my [my Tindie store](https://www.tindie.com/stores/filipwie/)   
+[Buy PCBs from Tindie](https://www.tindie.com/products/filipwie/pcbs-thermocouple-to-can-module-4-channels/)
 
 ## Documentation
 
