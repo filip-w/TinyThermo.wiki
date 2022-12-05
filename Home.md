@@ -1,4 +1,4 @@
-# Welcome to the TeenyThermo wiki!  
+# Welcome to the TinyThermo wiki!  
 <img src="https://user-images.githubusercontent.com/19527360/197715762-296d8adb-4eb1-4c4a-ade1-bad1a5c5d724.jpg" width="50%">
 
 A low-cost and accurate open source thermocouple to CAN module for the DIY enthusiast.  
