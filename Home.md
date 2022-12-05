@@ -24,6 +24,6 @@ Kits etc. will be available on my [my Tindie store](https://www.tindie.com/store
 
 ## Documentation
 
-### [Hardware](https://github.com/filip-w/TeenyThermo/wiki/Hardware)
+### [Hardware](https://github.com/filip-w/TinyThermo/wiki/Hardware)
 
-### [Software](https://github.com/filip-w/TeenyThermo/wiki/Software)
+### [Software](https://github.com/filip-w/TinyThermo/wiki/Software)
