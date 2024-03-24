@@ -25,5 +25,8 @@ Kits etc. will be available on my [my Tindie store](https://www.tindie.com/store
 ## Documentation
 
 ### [Hardware](https://github.com/filip-w/TinyThermo/wiki/Hardware)
+Cabling
+the mating connector is a 5-pin A-coded M12 female connector.
+Search for example AliExpress for "M12 A 5-pin female cable", to buy a cable of suitable length. 
 
 ### [Software](https://github.com/filip-w/TinyThermo/wiki/Software)
